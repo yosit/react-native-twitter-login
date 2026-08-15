@@ -1,3 +1,5 @@
+
+
 # react-native-twitter-login
 
-A sample on how to implement Twitter Login Button from twitter's SDK into a react native.
+A sample on how to implement the Twitter Login Button from Twitter's SDK in a React Native application.
